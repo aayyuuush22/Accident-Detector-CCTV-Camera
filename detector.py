@@ -5,7 +5,7 @@ from notification_system import send_alert_notification, get_current_location
 
 # --- Configuration ---
 # NOTE: Update this path to where your trained model 'best.pt' is saved
-MODEL_PATH = "emergency_detector_yolov8/best_detector_model/weights/best.pt"
+MODEL_PATH = "runs/detect/accident_detector/weights/best.pt"
 CAMERA_SOURCE = 0 # Use 0 for webcam, or a path/URL like "rtsp://..." for a network stream
 
 # Threshold for sending an alert (e.g., 0.7 for 70% confidence)
@@ -16,9 +16,8 @@ ALERT_COOLDOWN_SECONDS = 60
 
 # Event tracking for cooldown mechanism
 last_alert_time = {
-    'fire': 0,
-    'smoke': 0,
-    'car_accident': 0
+    'accident': 0,
+    'non-accident': 0
 }
 
 def main():
