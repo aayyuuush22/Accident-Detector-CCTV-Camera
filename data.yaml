@@ -1,0 +1,10 @@
+# Path to your custom dataset
+# NOTE: You MUST update these paths to the actual location of your training and validation data on your system.
+train: /path/to/your/emergency_dataset/images/train
+val: /path/to/your/emergency_dataset/images/val
+
+# Number of classes
+nc: 3
+
+# Class names in order (MUST match your dataset annotation order)
+names: ['fire', 'smoke', 'car_accident']
