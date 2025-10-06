@@ -1,0 +1,12 @@
+--- manish ---
+
+i have done some changes in the code (train.py & camera_test.py)
+
+added a labeled dataset of car accedents 
+
+to test the model run train.py 1st and then run camera_test.py 
+NOTE: training the model will take some time since the dataset is large
+
+the after training run the camera_test.py file and test with car Accident images with phone 
+
+---   ----
